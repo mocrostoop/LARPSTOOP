@@ -106,9 +106,10 @@ not what the binaries are tuned for.
 ## Releases
 
 Binaries live on the [GitHub Releases](../../releases) page — per version:
-FULL.zip, UPDATE.zip, `mfg-unlocker-helper.zip`, `sha256.txt`, `BUILD.txt`,
-source archives, and the release notes. `releases/` here keeps the text
-identity docs; the layout mirrors upstream LarpCity exactly.
+FULL.zip, UPDATE.zip, `mfg-unlocker-helper.zip`, `sha256.txt`, `BUILD.txt`
+and the release notes; source code comes from the tag archives GitHub
+generates automatically. `releases/` here keeps the text identity docs; the
+layout mirrors upstream LarpCity exactly.
 
 ## Methodology — no numbers, no claim
 

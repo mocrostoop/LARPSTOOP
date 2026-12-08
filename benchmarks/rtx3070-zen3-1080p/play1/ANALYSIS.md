@@ -68,9 +68,13 @@ session; keep watching `errors.log`.
 
 ## vs stock LarpCity v1.2.4
 
-- **Same-route A/B is pending** (play2, stock v1.2.4 via
-  `stoop-launcher/tools/use-stock.cmd`, same route/spot/settings). The table
-  in `../../releases/v1.0/README-v1.0.md` stays honest until it lands.
+- **Reference line: v1.2.4.** Upstream no longer ships v1.2.4 binaries; the
+  stock copy for the A/B is the **archived official package, SHA-256-pinned**
+  (`FEDAD17E1312DBD43CED5534C3F766C4B52FD7ABC42A477ED6FF1CB60E022F67` — see
+  `../../vs-v1.2.4.md`).
+- **Same-route A/B is pending** (play2 with the archived stock exe via
+  `stoop-launcher/tools/use-stock.cmd`, same route/spot/settings). The tables
+  stay honest until it lands.
 - Historical stock v1.2.4 sessions (earlier, **lighter** route): 16.4–30 fps
   envelope, worst windows 16–18 fps.
 - Honest expectation for a compiler-only fork: median +2–6%, lows +5–12%.

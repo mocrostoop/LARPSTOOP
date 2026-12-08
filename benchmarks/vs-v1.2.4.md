@@ -4,6 +4,12 @@
 against, always. This file holds every number, honest gaps included.
 Updated after every recorded session (`playN/` folders here).
 
+> **Availability note:** upstream no longer ships v1.2.4 on its releases page.
+> Our stock copy is the **archived official package, hash-pinned** —
+> `larp-v1.2.4-windows-FULL.zip`,
+> SHA-256 `FEDAD17E1312DBD43CED5534C3F766C4B52FD7ABC42A477ED6FF1CB60E022F67`.
+> Every stock number we publish comes from that exact binary.
+
 ## What v1.0 actually is, relative to 1.2.4
 
 | | LarpCity v1.2.4 | LARPSTOOP v1.0 |
@@ -47,9 +53,10 @@ Ryzen 5 5600.
 
 ## Same-route A/B — ⏳ PENDING (play2)
 
-Protocol: `stoop-launcher/tools/use-stock.cmd` → install stock v1.2.4 exe →
-**same route, same spot, same settings** → session `play2` → fill this table
-→ then `use-fork.cmd` to come back.
+Protocol: install the archived stock v1.2.4 exe (SHA-256 pinned above) via
+`stoop-launcher/tools/use-stock.cmd` → **same route, same spot, same
+settings** → session `play2` → fill this table → then `use-fork.cmd` to come
+back.
 
 | metric | stock v1.2.4 (play2) | LARPSTOOP v1.0 (play1) | delta |
 |---|---|---|---|
