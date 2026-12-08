@@ -2,8 +2,8 @@
 
 All notable changes to the fork. Versions follow the scheme: the current
 published build is v1.0; community-reported fixes and improvements go to v1.1+.
-Comparisons: from v1.1 on, release-vs-release (v1.1 vs v1.0) — v1.0's
-recorded numbers are the baseline (`benchmarks/`).
+Comparisons: the next release (v1.1, in progress) will be benchmarked against
+v1.0 — v1.0's recorded numbers are the baseline (`benchmarks/`).
 
 ## [v1.0] — first fork build
 
@@ -35,7 +35,7 @@ Companion tooling (separate project, not part of the fork binary):
   **purple/blue surface noise** in sea/coastal scenes (session screenshots
   archived locally)
 
-## [Unreleased] — v1.1 candidates
+## [Unreleased] — planned for v1.1 (in progress)
 
 Ranked from evidence + community research (docs/research/*.md) — each needs its
 own A/B session before landing:

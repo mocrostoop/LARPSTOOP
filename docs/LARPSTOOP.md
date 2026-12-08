@@ -6,7 +6,7 @@
 reverts — exact head commit `cb5d7f63daea6511946979887c7ffceb70fa6669`
 (v1.2.4 lineage + 2 rc1 commits, incl. the #484 `LARP_HOST_FLOAT` revert that
 returns in upstream v1.3.0). All upstream work is kept; we only continue it.
-From v1.1 on, benchmarks are release-vs-release (v1.1 vs v1.0).
+The next release (v1.1, in progress) will be benchmarked against v1.0.
 
 ## Changes vs upstream (this fork, v1.0)
 1. **Build profile tuned for the bench machine (Ryzen 5 5600 / RTX 3070):**

@@ -46,7 +46,7 @@ session evidence holds. See `docs/CHANGELOG.md` for the candidate list and statu
 
 ---
 
-## Known issues — v1.1 must-fix list
+## Known issues — planned fixes for v1.1 (work in progress)
 
 These come from the recorded evidence (`benchmarks/` — screenshots archived
 locally):
@@ -57,11 +57,11 @@ locally):
    (7814/8192 MB peak, >90% during 53% of the session) and an
    `larp_gpu::regions` error (`title memory read inside a buffer the GPU
    owns`, `shadow.rs:3093`) 2–4 minutes before the visual artifacts. We came
-   to reach native-level quality — this goes FIRST. *(v1.1)*
+   to reach native-level quality — this goes FIRST. *(planned v1.1)*
 2. **Draw-submission wall in driving scenes**: 4k avg → 11.4k draws/frame with
    `preparing` spikes of 20–37 ms while the GPU sits at ~52% average utilization
    (confirmed CPU-bound). Candidates: hot-PSO residency, submit batching,
-   pipeline wait budget. *(v1.1)*
+   pipeline wait budget. *(planned v1.1)*
 3. **DLSS-FG on RTX 30** works through the MFG unlocker (see the
    `mfg-unlocker-helper.zip` on the Releases page); upstream warns it can break
    DLSS-SR with `0xBAD00004` — never happened in practice here, but the helper
@@ -115,8 +115,8 @@ Every performance change is validated with recorded session folders:
 per-second frames (fps, ms/frame, draws, preparing-ms), deep NVML telemetry
 (power/clocks/throttle-reasons/PCIe), CPU/RAM sampling, and per-category logs
 (shaders / pipeline / graphics / errors). The criteria are `worst10s_avg_fps`
-and `one_pct_low_fps` — medians are the sanity check. From v1.1 on, releases
-are benchmarked against each other (v1.1 vs v1.0) — same route, same spot,
+and `one_pct_low_fps` — medians are the sanity check. The next release
+(v1.1, in progress) will be benchmarked against v1.0 — same route, same spot,
 same settings.
 
 ## Credits & license

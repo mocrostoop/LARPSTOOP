@@ -57,7 +57,7 @@ Screenshots with the purple/blue vegetation noise: taken at 01:26:01,
 01:26:52 and 01:28:17 (archived locally, not in this repo) — **2–4 minutes
 after the error**, same coastal section, **while VRAM was in its >90% zone**.
 Working hypothesis: stale GPU-owned buffer read under extreme VRAM pressure.
-This is v1.1 fix #1.
+This is planned v1.1 fix #1.
 
 ### Frame Generation check
 
@@ -68,13 +68,13 @@ session; keep watching `errors.log`.
 
 ## A/B policy
 
-From **v1.1 on, benchmarks are release-vs-release** (v1.1 vs v1.0): same
+The next release (**v1.1**, in progress) will be benchmarked against v1.0: same
 route, same spot, same settings; `worst10s_avg_fps` + `one_pct_low_fps`
 decide. v1.0 is the recorded baseline (numbers above) — the compiler-only
 deltas (expected median +2–6%, lows +5–12%) get measured against our own
 next release, not against upstream builds.
 
-## Conclusions → v1.1 worklist (priority order)
+## Conclusions → planned v1.1 fixes (in progress, priority order)
 
 1. **VRAM ceiling + purple noise** (first-party, documented here): kept-mips
    guard experiment (`LARP_KEPT_MIPS_MB=512`), investigate

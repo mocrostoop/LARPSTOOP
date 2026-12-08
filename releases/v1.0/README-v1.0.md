@@ -30,12 +30,13 @@ Session `benchmarks/rtx3070-zen3-1080p/play1` — the heavy night-driving window
 
 ## A/B policy
 
-Recorded sessions live in `benchmarks/`. From **v1.1 on, we benchmark
-release-vs-release** (v1.1 vs v1.0) — same route, same spot, same settings.
+Recorded sessions live in `benchmarks/`. The next release (**v1.1**, in
+progress) will be benchmarked against v1.0 — same route, same spot, same
+settings.
 `worst10s_avg_fps` and `one_pct_low_fps` decide; medians are the sanity check.
 Rule of the house: **no claim without recorded session numbers.**
 
-## Known issues carried into v1.1
+## Known issues — planned fixes for v1.1 (in progress)
 
-See the main README ("Known issues — v1.1 must-fix list"): sea/coastal purple
+See the main README ("Known issues — planned fixes for v1.1"): sea/coastal purple
 noise (VRAM 95.6% peak + `regions` error), the draw-submission wall, MFG helper.

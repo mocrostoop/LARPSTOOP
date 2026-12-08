@@ -18,7 +18,7 @@ Personal paths are scrubbed from published copies (`<install-dir>` /
 ## Criteria
 
 `worst10s_avg_fps` and `one_pct_low_fps` decide; `median_fps` is the sanity
-check. From v1.1 on, benchmarks are release-vs-release (v1.1 vs v1.0).
+check. The next release (v1.1, in progress) will be benchmarked against v1.0.
 The 30 fps **cap never moves** until it holds 100% stable in the
 hardest scenes — that is Phase 1 (Xbox Series S parity). Only then do we
 raise graphics toward PS5 level, then native (DLAA, no DLSS).
@@ -27,4 +27,4 @@ raise graphics toward PS5 level, then native (DLAA, no DLSS).
 
 - CPU-bound confirmed: GPU 52% avg utilization, zero throttle flags
 - VRAM chronic pressure: >90% of 8 GB in 53% of session samples
-- purple-noise ERROR (`shadow.rs:3093`) = v1.1 fix #1, see play1 `ANALYSIS.md`
+- purple-noise ERROR (`shadow.rs:3093`) = planned v1.1 fix #1, see play1 `ANALYSIS.md`
