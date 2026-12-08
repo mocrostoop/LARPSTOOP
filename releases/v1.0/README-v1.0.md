@@ -28,29 +28,12 @@ Session `benchmarks/rtx3070-zen3-1080p/play1` — the heavy night-driving window
 | GPU power / temp | 104 W avg (limit 220) / 49 °C avg — no throttling |
 | VRAM | 4.8 GB avg · **peak 7814 / 8192 MB (95.6%)** · >90% during 53% of session |
 
-## vs stock — the honest A/B picture
+## A/B policy
 
-**Reference line: LarpCity v1.2.4** — the stable base this project benchmarks
-against. Upstream no longer ships v1.2.4 on its releases page; our stock copy
-is the **archived official package, hash-pinned**:
-
-```
-larp-v1.2.4-windows-FULL.zip
-SHA-256: FEDAD17E1312DBD43CED5534C3F766C4B52FD7ABC42A477ED6FF1CB60E022F67
-```
-
-The same-route A/B (play2 — the archived stock v1.2.4 exe, same route / same
-spot / same settings as play1) is pending; the table fills only after it runs.
-Historical stock v1.2.4 envelope (earlier sessions, **lighter** route —
-context only, not same-route): 16.4–30 fps, worst windows 16–18 fps.
-
-| metric | stock v1.2.4 (play2) | LARPSTOOP v1.0 (play1) | delta |
-|---|---|---|---|
-| median fps | _pending_ | 25.3 | — |
-| 1% low fps | _pending_ | 14.5 | — |
-| worst 10s window | _pending_ | ~14–16 | — |
-
-Rule of the house: **no claim without this table filled.**
+Recorded sessions live in `benchmarks/`. From **v1.1 on, we benchmark
+release-vs-release** (v1.1 vs v1.0) — same route, same spot, same settings.
+`worst10s_avg_fps` and `one_pct_low_fps` decide; medians are the sanity check.
+Rule of the house: **no claim without recorded session numbers.**
 
 ## Known issues carried into v1.1
 

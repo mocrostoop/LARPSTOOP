@@ -2,8 +2,8 @@
 
 All notable changes to the fork. Versions follow the scheme: the current
 published build is v1.0; community-reported fixes and improvements go to v1.1+.
-Benchmark reference line: **LarpCity v1.2.4 (latest stable)** — that is what we
-compare ourselves against.
+Comparisons: from v1.1 on, release-vs-release (v1.1 vs v1.0) — v1.0's
+recorded numbers are the baseline (`benchmarks/`).
 
 ## [v1.0] — first fork build
 

@@ -66,19 +66,13 @@ working at ~2×, base stays capped at 30 as designed. The startup WARN about
 `0xBAD00004` (DLSS-SR breaking under NGX detours) **did not occur** this
 session; keep watching `errors.log`.
 
-## vs stock LarpCity v1.2.4
+## A/B policy
 
-- **Reference line: v1.2.4.** Upstream no longer ships v1.2.4 binaries; the
-  stock copy for the A/B is the **archived official package, SHA-256-pinned**
-  (`FEDAD17E1312DBD43CED5534C3F766C4B52FD7ABC42A477ED6FF1CB60E022F67` — see
-  `../../vs-v1.2.4.md`).
-- **Same-route A/B is pending** (play2 with the archived stock exe via
-  `stoop-launcher/tools/use-stock.cmd`, same route/spot/settings). The tables
-  stay honest until it lands.
-- Historical stock v1.2.4 sessions (earlier, **lighter** route): 16.4–30 fps
-  envelope, worst windows 16–18 fps.
-- Honest expectation for a compiler-only fork: median +2–6%, lows +5–12%.
-  The big jumps are expected from the v1.1 behavior fixes, not from v1.0.
+From **v1.1 on, benchmarks are release-vs-release** (v1.1 vs v1.0): same
+route, same spot, same settings; `worst10s_avg_fps` + `one_pct_low_fps`
+decide. v1.0 is the recorded baseline (numbers above) — the compiler-only
+deltas (expected median +2–6%, lows +5–12%) get measured against our own
+next release, not against upstream builds.
 
 ## Conclusions → v1.1 worklist (priority order)
 

@@ -10,9 +10,7 @@ VIctory (Marvisak) → CNF larp (1c2a608) → LarpCity → LARPSTOOP
 ```
 
 **Base: LarpCity v1.2.4 (the latest stable)** — plus upstream's v1.2.5-rc.1
-stability reverts. v1.2.4 is the reference line we benchmark ourselves against
-(see `benchmarks/vs-v1.2.4.md`). Exact commit hashes live in every release's
-`BUILD.txt`.
+stability reverts. Exact commit hashes live in every release's `BUILD.txt`.
 
 ---
 
@@ -117,8 +115,9 @@ Every performance change is validated with recorded session folders:
 per-second frames (fps, ms/frame, draws, preparing-ms), deep NVML telemetry
 (power/clocks/throttle-reasons/PCIe), CPU/RAM sampling, and per-category logs
 (shaders / pipeline / graphics / errors). The criteria are `worst10s_avg_fps`
-and `one_pct_low_fps` — medians are the sanity check. Stock-vs-fork runs use
-the same route, same spot, same settings. Start at `benchmarks/vs-v1.2.4.md`.
+and `one_pct_low_fps` — medians are the sanity check. From v1.1 on, releases
+are benchmarked against each other (v1.1 vs v1.0) — same route, same spot,
+same settings.
 
 ## Credits & license
 

@@ -11,7 +11,6 @@ is the written read-out with conclusions.
 | folder | build | scenario | status |
 |---|---|---|---|
 | `rtx3070-zen3-1080p/play1/` | LARPSTOOP v1.0 (base v1.2.4 + rc1 reverts) | night driving + coast (worst case) | ✅ analyzed — see its `ANALYSIS.md` |
-| `rtx3070-zen3-1080p/play2/` | stock LarpCity v1.2.4 | same route, same spot | ⏳ pending — same-route A/B |
 
 Personal paths are scrubbed from published copies (`<install-dir>` /
 `<user-dir>`); the unmodified originals stay on the bench machine only.
@@ -19,7 +18,8 @@ Personal paths are scrubbed from published copies (`<install-dir>` /
 ## Criteria
 
 `worst10s_avg_fps` and `one_pct_low_fps` decide; `median_fps` is the sanity
-check. The 30 fps **cap never moves** until it holds 100% stable in the
+check. From v1.1 on, benchmarks are release-vs-release (v1.1 vs v1.0).
+The 30 fps **cap never moves** until it holds 100% stable in the
 hardest scenes — that is Phase 1 (Xbox Series S parity). Only then do we
 raise graphics toward PS5 level, then native (DLAA, no DLSS).
 

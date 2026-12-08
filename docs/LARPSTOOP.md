@@ -6,9 +6,7 @@
 reverts — exact head commit `cb5d7f63daea6511946979887c7ffceb70fa6669`
 (v1.2.4 lineage + 2 rc1 commits, incl. the #484 `LARP_HOST_FLOAT` revert that
 returns in upstream v1.3.0). All upstream work is kept; we only continue it.
-**v1.2.4 is the reference line we benchmark against** (see
-`benchmarks/vs-v1.2.4.md`; the stock copy is the archived official package,
-SHA-256-pinned there).
+From v1.1 on, benchmarks are release-vs-release (v1.1 vs v1.0).
 
 ## Changes vs upstream (this fork, v1.0)
 1. **Build profile tuned for the bench machine (Ryzen 5 5600 / RTX 3070):**
@@ -41,7 +39,7 @@ No new `LARP_*` env vars, no `options.ini` switches, no behavior changes.
 cargo build --release -p larp        # run from the neutral path (see Path hygiene)
 copy target\release\larp.exe <game>\Larp\bin\larp.exe
 ```
-Keep the stock exe as `larp.exe.stock-v1.2.4` next to it for A/B.
+Keep the previous exe as `larp.exe.stock-v1.2.4` as a rollback backup.
 
 ## License
 GPL-3.0-or-later, inherited from LarpCity / VIctory / CNF-Larp. This fork's
