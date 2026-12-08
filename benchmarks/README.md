@@ -14,7 +14,7 @@ is the written read-out with conclusions.
 | `rtx3070-zen3-1080p/play2/` | stock LarpCity v1.2.4 | same route, same spot | ⏳ pending — same-route A/B |
 
 Personal paths are scrubbed from published copies (`<install-dir>` /
-`<user-dir>`); originals stay local in `../stoop-launcher/reports/`.
+`<user-dir>`); the unmodified originals stay on the bench machine only.
 
 ## Criteria
 
