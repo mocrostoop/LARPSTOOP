@@ -1,4 +1,18 @@
+[build]
+# Personal fork: build for THIS machine (Ryzen 5 5600 = Zen 3). Lets LLVM
+# use AVX2/BMI/etc. everywhere instead of generic x86-64 baseline.
+# Path hygiene: build the workspace from a neutral path (a junction or copy,
+# e.g. C:\larp-fork-build) so shipped binaries carry no personal filesystem
+# paths; the remap below rewrites that neutral prefix to a short tag.
+# If you build from a personal directory, add your own --remap-path-prefix
+# lines locally — keep them out of this committed file.
+rustflags = ["-C", "target-cpu=native",
+    "--remap-path-prefix=C:\\larp-fork-build=larp-fork-build"]
+
 [env]
+# Fork identity: baked into the exe via option_env!("LARP_BUILD") — shows in
+# the window caption, the perf overlay, and the first line of the log.
+LARP_BUILD = "v1.0"
 # Tracy's client (`larp-tracy`, feature `tracy`) without call stacks: the
 # layer asks for none, and on Windows their set-up loads every module's
 # symbols through DbgHelp and changes `_NT_SYMBOL_PATH`.

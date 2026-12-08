@@ -1,0 +1,8 @@
+LARPSTOOP v1.0 - a fork of LarpCity v1.2.4 (GPL-3.0-or-later)
+base: LarpCity v1.2.4 (latest stable) plus upstream's v1.2.5-rc.1 stability reverts
+(exact commit: cb5d7f63daea6511946979887c7ffceb70fa6669)
+deltas: build profile only - fat LTO, codegen-units=1, target-cpu=native (Zen 3),
+        local-path remap, fork identity strings. No logic changes.
+official upstream builds: github.com/larpcity/larp/releaseslarp.exe SHA-256: 4EDD5B8776759FF17563266F57E329802947142E4977B788D5C874BDD551ECAD
+upstream rc1 larp.exe reference: E2E9F8CC5E0C3CBB48B32E68B7B78756CBDE495DEAFBCB213F80B50961AE5BB1
+

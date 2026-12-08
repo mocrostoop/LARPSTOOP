@@ -1,0 +1,328 @@
+﻿settings       menu: LARP_CONTROLS=pad
+settings       menu: LARP_MFG_UNLOCKER=1
+settings       menu: LARP_PERF_OVERLAY=medium
+settings       menu: LARP_DISPLAY_MODE=borderless
+settings       <install-dir>\data\7952987A\settings.ini: 12 of 103 options set: upscaler=dlss, upscaler_mode=quality, upscaler_sharpening=0.3, frame_generation=2x, frame_generator=fsr, reflex=boost, motion_blur=off, grass_lod=0.5, object_detail_distance=0.5, texture_upgrades_a_frame=20, people_texture_limit=high, rt_dynamic_shadows=off; fixed by the environment: frame_rate=30 (LARP_FRAME_RATE)
+resolution     the title's output size this run: the title's own, its saved setting
+dlss           DLSS: NGX core C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_da51e5796702c926\_nvngx.dll, model folder <install-dir>\bin\dlss, preset M, parameter maps with overloads in reverse order
+dlss           FSR: FidelityFX loader <install-dir>\bin\fsr\amd_fidelityfx_loader_dx12.dll; upscaler versions 3.1.6, 2.3.4; frame generation versions 3.1.6
+dlss           DittoSR not there: no <install-dir>\bin\dittosr\amd_fidelityfx_dx12.dll
+dlss           frame generation by DLSS available: at most 5 generated to each frame of the title (6x)
+dlss           frame generation by FSR available: at most 1 generated to each frame of the title (2x); versions 3.1.6
+dlss           frame generation by MVFG available: at most 5 generated to each frame of the title (6x)
+dlss           frame generation by DittoSR not there: DittoSR is not there: no <install-dir>\bin\dittosr\amd_fidelityfx_dx12.dll
+dlss           frame generation by FSR at the start, 1 generated to each frame (2x); changed in the layer's menu, made at the first present it is on for
+settings       the title's first settings apply: ours put in: frame_rate 30 (the title's 30), motion_blur off (the title's on), grass_lod 0.5 (the title's 0.8), object_detail_distance 0.5 (the title's 1), texture_upgrades_a_frame 20 (the title's 5), people_texture_limit high (the title's ultra), rt_dynamic_shadows off (the title's on)
+[2m2026-12-08T00:58:09.505270Z[0m [33m WARN[0m [2mlarp::mods[0m[2m:[0m MFG Unlocker (external): on RTX 20/30 the unlocker's NGX detours often make larp's DLSS upscaler fail with 0xBAD00004; Streamline frame generation still works. For DLSS SuperSampling without that error, unset LARP_MFG_UNLOCKER or remove the unlocker DLL (see #818 / #1080).
+[2m2026-12-08T00:58:09.852301Z[0m [32m INFO[0m [2mlarp_hle::modules::gameinput::haptics[0m[2m:[0m haptics: mixer hook ready in standby (will start automatically when a PlayStation pad connects; LARP_DS_HAPTICS=0 disables)
+[2m2026-12-08T00:58:12.590809Z[0m [32m INFO[0m [2mlarp_gpu::slfg[0m[2m:[0m Streamline: DLSS Frame Generation is supported on this GPU [3mrequirements[0m[2m=[0m"OS 10.0.26300 (needs 10.0.19041), driver 621.47.0 (needs 512.15.0), hardware GPU scheduling"
+[2m2026-12-08T00:58:12.591335Z[0m [32m INFO[0m [2mlarp_gpu::slfg[0m[2m:[0m Streamline: Reflex is supported on this GPU [3mrequirements[0m[2m=[0m"OS 10.0.26300 (needs 10.0.0), driver 621.47.0 (needs 512.15.0)"
+[2m2026-12-08T00:58:12.591445Z[0m [32m INFO[0m [2mlarp_gpu::slfg[0m[2m:[0m Streamline loaded (manual hooking, no downloads) [3mlibrary[0m[2m=[0m<install-dir>\bin\streamline\sl.interposer.dll [3madapter[0m[2m=[0m"NVIDIA GeForce RTX 3070" [3mframegen[0m[2m=[0mtrue [3mreflex[0m[2m=[0mtrue
+[2m2026-12-08T00:58:12.818429Z[0m [32m INFO[0m [2mlarp_gpu::host[0m[2m:[0m host device: selected high-performance adapter [3madapter[0m[2m=[0mNVIDIA GeForce RTX 3070 [3mvendor[0m[2m=[0m0x10de [3mvram_mb[0m[2m=[0m8017
+[2m2026-12-08T00:58:15.276111Z[0m [32m INFO[0m [2mlarp_gpu::slfg[0m[2m:[0m Streamline: DLSS Frame Generation loaded [3mstreamline[0m[2m=[0m2.14.16 [3mngx[0m[2m=[0m310.9.16
+[2m2026-12-08T00:58:15.276356Z[0m [32m INFO[0m [2mlarp_gpu::slfg[0m[2m:[0m Streamline: Reflex loaded [3mstreamline[0m[2m=[0m2.14.16 [3mngx[0m[2m=[0m0.0.0
+[2m2026-12-08T00:58:16.031550Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m Reflex: through Streamline (its frame generation needs Streamline's Reflex and PCL markers)
+[2m2026-12-08T00:58:16.031828Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m Reflex: low latency mode on; the update thread sleeps before each game tick for as long as the driver says [3mboost[0m[2m=[0mtrue
+[2m2026-12-08T00:58:16.367725Z[0m [32m INFO[0m [2mlarp_gpu::slfg[0m[2m:[0m Streamline: our swap chain is Streamline's proxy; DLSS Frame Generation runs on its presents [3mbuffers[0m[2m=[0m4
+[2m2026-12-08T00:58:20.878693Z[0m [32m INFO[0m [2mlarp_gpu::dlss[0m[2m:[0m upscaler: the title made its FidelityFX context [3mupscaler[0m[2m=[0m"DLSS" [3mflags[0m[2m=[0m0x29 [3mhdr[0m[2m=[0mtrue [3mdepth_inverted[0m[2m=[0mtrue [3mauto_exposure[0m[2m=[0mtrue [3mmax_render[0m[2m=[0m1280x720 [3mmax_upscale[0m[2m=[0m1920x1080
+[2m2026-12-08T01:03:42.384242Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 1 sleeps before a game tick since the last line, 0.7 ms on average, the longest 0.7 ms
+[2m2026-12-08T01:03:52.517808Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 66 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.0 ms
+[2m2026-12-08T01:03:57.984829Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 132 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.0 ms
+[2m2026-12-08T01:04:02.183319Z[0m [32m INFO[0m [2mlarp_gpu::dlss[0m[2m:[0m DLSS: feature made [3mrender[0m[2m=[0m1280x720 [3moutput[0m[2m=[0m1920x1080 [3mperf_quality[0m[2m=[0m2 [3mpreset[0m[2m=[0m"M" [3mflags[0m[2m=[0m0x4b
+[2m2026-12-08T01:04:02.987103Z[0m [32m INFO[0m [2mlarp_gpu::sharpen[0m[2m:[0m sharpening: NVIDIA Image Scaling on DLSS's picture; a copy of the output made for its size and format [3msize[0m[2m=[0m1920x1080 [3mformat[0m[2m=[0m10 [3mmode[0m[2m=[0m"linear HDR" [3mstrength[0m[2m=[0m0.30000001192092896
+[2m2026-12-08T01:04:03.347991Z[0m [32m INFO[0m [2mlarp_gpu::slfg[0m[2m:[0m Streamline: DLSS Frame Generation: most frames generated to each on this card [3mmost[0m[2m=[0m5 [3mnative_most[0m[2m=[0m5 [3mcode[0m[2m=[0m0
+[2m2026-12-08T01:04:03.348555Z[0m [32m INFO[0m [2mlarp_gpu::slfg[0m[2m:[0m Streamline: DLSS Frame Generation switched [3mon[0m[2m=[0mtrue [3mtimes[0m[2m=[0m2 [3mcode[0m[2m=[0m0 [3mresult[0m[2m=[0m"ok"
+[2m2026-12-08T01:04:03.356314Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 205 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.0 ms
+[2m2026-12-08T01:04:03.499496Z[0m [33m WARN[0m [2mstreamline[0m[2m:[0m [01-04-03][streamline][warn][tid:15164][353s:361ms:459us]d3d12.cpp:2533[cloneResource] One or more tagged resources use an unsupported alignment that is being overridden to 0 (e.g. resource 'nv.sl.dlss_g.clone.dlfg-output_0': alignment 65536). Further occurrences are not logged.
+[2m2026-12-08T01:04:04.380921Z[0m [32m INFO[0m [2mlarp_gpu::pager[0m[2m:[0m streamed memory: 1186778 refusals of 195682.9 MB in all for the title's budget and 0 of 0.0 MB for room in the arena since the start (in use 2415.8 MB of a 2416.3 MB budget, automatic for this card's memory); while refused, the title may show lower-detail or missing streamed models and textures
+[2m2026-12-08T01:04:08.470976Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 101 sleeps before a game tick since the last line, 0.1 ms on average, the longest 3.0 ms
+[2m2026-12-08T01:04:13.683857Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 88 sleeps before a game tick since the last line, 0.2 ms on average, the longest 9.4 ms
+[2m2026-12-08T01:04:18.833320Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 115 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.7 ms
+[2m2026-12-08T01:04:23.994929Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 119 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.0 ms
+[2m2026-12-08T01:04:29.098956Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 130 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.0 ms
+[2m2026-12-08T01:04:34.222145Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 141 sleeps before a game tick since the last line, 0.1 ms on average, the longest 2.4 ms
+[2m2026-12-08T01:04:39.283809Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 148 sleeps before a game tick since the last line, 0.2 ms on average, the longest 5.2 ms
+[2m2026-12-08T01:04:44.383772Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 150 sleeps before a game tick since the last line, 0.1 ms on average, the longest 5.2 ms
+[2m2026-12-08T01:04:49.451045Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 152 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.1 ms
+[2m2026-12-08T01:04:50.783492Z[0m [32m INFO[0m [2mlarp_gpu::slfg[0m[2m:[0m Streamline: DLSS Frame Generation switched [3mon[0m[2m=[0mfalse [3mtimes[0m[2m=[0m1 [3mcode[0m[2m=[0m0 [3mresult[0m[2m=[0m"ok"
+[2m2026-12-08T01:04:52.039871Z[0m [32m INFO[0m [2mlarp_gpu::slfg[0m[2m:[0m Streamline: DLSS Frame Generation switched [3mon[0m[2m=[0mtrue [3mtimes[0m[2m=[0m2 [3mcode[0m[2m=[0m0 [3mresult[0m[2m=[0m"ok"
+[2m2026-12-08T01:04:54.554251Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 129 sleeps before a game tick since the last line, 0.6 ms on average, the longest 9.8 ms
+[2m2026-12-08T01:04:59.649915Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 142 sleeps before a game tick since the last line, 18.3 ms on average, the longest 30.2 ms
+[2m2026-12-08T01:05:04.694622Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 148 sleeps before a game tick since the last line, 0.1 ms on average, the longest 5.5 ms
+[2m2026-12-08T01:05:09.867062Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 91 sleeps before a game tick since the last line, 0.2 ms on average, the longest 4.2 ms
+[2m2026-12-08T01:05:15.015766Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 87 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.0 ms
+[2m2026-12-08T01:05:20.162388Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 112 sleeps before a game tick since the last line, 0.0 ms on average, the longest 1.0 ms
+[2m2026-12-08T01:05:25.304391Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 140 sleeps before a game tick since the last line, 0.5 ms on average, the longest 6.8 ms
+[2m2026-12-08T01:05:30.398500Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 129 sleeps before a game tick since the last line, 6.3 ms on average, the longest 26.5 ms
+[2m2026-12-08T01:05:35.538223Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 130 sleeps before a game tick since the last line, 21.3 ms on average, the longest 27.2 ms
+[2m2026-12-08T01:05:40.616605Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 142 sleeps before a game tick since the last line, 13.2 ms on average, the longest 25.7 ms
+[2m2026-12-08T01:05:45.698444Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 124 sleeps before a game tick since the last line, 20.2 ms on average, the longest 26.3 ms
+[2m2026-12-08T01:05:50.782023Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 141 sleeps before a game tick since the last line, 9.1 ms on average, the longest 25.3 ms
+[2m2026-12-08T01:05:55.873277Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 129 sleeps before a game tick since the last line, 15.6 ms on average, the longest 25.7 ms
+[2m2026-12-08T01:06:00.986474Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 148 sleeps before a game tick since the last line, 19.1 ms on average, the longest 21.3 ms
+[2m2026-12-08T01:06:06.072796Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 142 sleeps before a game tick since the last line, 20.6 ms on average, the longest 24.4 ms
+[2m2026-12-08T01:06:11.178137Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 139 sleeps before a game tick since the last line, 21.6 ms on average, the longest 24.2 ms
+[2m2026-12-08T01:06:16.269293Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 129 sleeps before a game tick since the last line, 23.8 ms on average, the longest 27.3 ms
+[2m2026-12-08T01:06:21.318607Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 144 sleeps before a game tick since the last line, 22.1 ms on average, the longest 26.2 ms
+[2m2026-12-08T01:06:26.442306Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 140 sleeps before a game tick since the last line, 23.4 ms on average, the longest 29.7 ms
+[2m2026-12-08T01:06:31.553982Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 139 sleeps before a game tick since the last line, 19.5 ms on average, the longest 23.7 ms
+[2m2026-12-08T01:06:36.703913Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 114 sleeps before a game tick since the last line, 31.4 ms on average, the longest 32.8 ms
+[2m2026-12-08T01:06:41.858001Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 115 sleeps before a game tick since the last line, 31.4 ms on average, the longest 32.5 ms
+[2m2026-12-08T01:06:46.927099Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 146 sleeps before a game tick since the last line, 17.6 ms on average, the longest 31.2 ms
+[2m2026-12-08T01:06:52.015582Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 140 sleeps before a game tick since the last line, 19.0 ms on average, the longest 28.6 ms
+[2m2026-12-08T01:06:57.118717Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 126 sleeps before a game tick since the last line, 22.2 ms on average, the longest 31.8 ms
+[2m2026-12-08T01:07:02.213199Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 121 sleeps before a game tick since the last line, 28.4 ms on average, the longest 31.7 ms
+[2m2026-12-08T01:07:07.296156Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 131 sleeps before a game tick since the last line, 23.8 ms on average, the longest 32.2 ms
+[2m2026-12-08T01:07:12.397265Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 122 sleeps before a game tick since the last line, 26.0 ms on average, the longest 32.8 ms
+[2m2026-12-08T01:07:17.486582Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 146 sleeps before a game tick since the last line, 18.4 ms on average, the longest 22.3 ms
+[2m2026-12-08T01:07:22.588412Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 148 sleeps before a game tick since the last line, 19.7 ms on average, the longest 23.6 ms
+[2m2026-12-08T01:07:27.681987Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 150 sleeps before a game tick since the last line, 14.3 ms on average, the longest 25.4 ms
+[2m2026-12-08T01:07:32.806633Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 138 sleeps before a game tick since the last line, 23.0 ms on average, the longest 27.6 ms
+[2m2026-12-08T01:07:37.911714Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 135 sleeps before a game tick since the last line, 21.6 ms on average, the longest 29.6 ms
+[2m2026-12-08T01:07:42.982430Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 154 sleeps before a game tick since the last line, 1.7 ms on average, the longest 19.4 ms
+[2m2026-12-08T01:07:48.081417Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 153 sleeps before a game tick since the last line, 0.1 ms on average, the longest 2.5 ms
+[2m2026-12-08T01:07:53.103336Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 149 sleeps before a game tick since the last line, 7.6 ms on average, the longest 22.9 ms
+[2m2026-12-08T01:07:58.209477Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 145 sleeps before a game tick since the last line, 22.3 ms on average, the longest 24.3 ms
+[2m2026-12-08T01:08:03.274346Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 138 sleeps before a game tick since the last line, 23.9 ms on average, the longest 27.1 ms
+[2m2026-12-08T01:08:08.402139Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 143 sleeps before a game tick since the last line, 18.4 ms on average, the longest 28.0 ms
+[2m2026-12-08T01:08:13.439336Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 133 sleeps before a game tick since the last line, 17.8 ms on average, the longest 28.6 ms
+[2m2026-12-08T01:08:18.527997Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 135 sleeps before a game tick since the last line, 24.5 ms on average, the longest 27.8 ms
+[2m2026-12-08T01:08:23.639264Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 140 sleeps before a game tick since the last line, 23.8 ms on average, the longest 25.6 ms
+[2m2026-12-08T01:08:28.755951Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 132 sleeps before a game tick since the last line, 19.2 ms on average, the longest 26.5 ms
+[2m2026-12-08T01:08:33.862935Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 128 sleeps before a game tick since the last line, 4.4 ms on average, the longest 17.1 ms
+[2m2026-12-08T01:08:38.955848Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 136 sleeps before a game tick since the last line, 0.8 ms on average, the longest 8.4 ms
+[2m2026-12-08T01:08:43.999215Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 140 sleeps before a game tick since the last line, 0.1 ms on average, the longest 1.5 ms
+[2m2026-12-08T01:08:49.111455Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 140 sleeps before a game tick since the last line, 0.1 ms on average, the longest 2.8 ms
+[2m2026-12-08T01:08:54.189984Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 145 sleeps before a game tick since the last line, 0.7 ms on average, the longest 5.6 ms
+[2m2026-12-08T01:08:59.288618Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 145 sleeps before a game tick since the last line, 0.9 ms on average, the longest 6.9 ms
+[2m2026-12-08T01:09:04.380836Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 146 sleeps before a game tick since the last line, 0.7 ms on average, the longest 8.1 ms
+[2m2026-12-08T01:09:09.470162Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 143 sleeps before a game tick since the last line, 0.6 ms on average, the longest 6.2 ms
+[2m2026-12-08T01:09:14.555146Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 144 sleeps before a game tick since the last line, 0.7 ms on average, the longest 4.6 ms
+[2m2026-12-08T01:09:19.651750Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 150 sleeps before a game tick since the last line, 0.7 ms on average, the longest 7.9 ms
+[2m2026-12-08T01:09:24.781071Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 150 sleeps before a game tick since the last line, 2.8 ms on average, the longest 17.2 ms
+[2m2026-12-08T01:09:29.868564Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 145 sleeps before a game tick since the last line, 0.9 ms on average, the longest 6.8 ms
+[2m2026-12-08T01:09:34.958244Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 137 sleeps before a game tick since the last line, 1.1 ms on average, the longest 9.0 ms
+[2m2026-12-08T01:09:40.080037Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 130 sleeps before a game tick since the last line, 0.7 ms on average, the longest 6.1 ms
+[2m2026-12-08T01:09:45.202282Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 129 sleeps before a game tick since the last line, 1.0 ms on average, the longest 8.9 ms
+[2m2026-12-08T01:09:50.285373Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 131 sleeps before a game tick since the last line, 6.2 ms on average, the longest 24.9 ms
+[2m2026-12-08T01:09:55.408345Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 125 sleeps before a game tick since the last line, 18.9 ms on average, the longest 25.9 ms
+[2m2026-12-08T01:10:00.498556Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 117 sleeps before a game tick since the last line, 4.5 ms on average, the longest 21.3 ms
+[2m2026-12-08T01:10:05.639193Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 121 sleeps before a game tick since the last line, 26.1 ms on average, the longest 29.4 ms
+[2m2026-12-08T01:10:10.770317Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 128 sleeps before a game tick since the last line, 22.9 ms on average, the longest 27.7 ms
+[2m2026-12-08T01:10:15.859037Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 141 sleeps before a game tick since the last line, 7.1 ms on average, the longest 23.2 ms
+[2m2026-12-08T01:10:20.921472Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 142 sleeps before a game tick since the last line, 1.4 ms on average, the longest 9.3 ms
+[2m2026-12-08T01:10:25.980195Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 139 sleeps before a game tick since the last line, 5.1 ms on average, the longest 23.6 ms
+[2m2026-12-08T01:10:31.074513Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 133 sleeps before a game tick since the last line, 12.4 ms on average, the longest 30.8 ms
+[2m2026-12-08T01:10:36.184891Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 130 sleeps before a game tick since the last line, 26.6 ms on average, the longest 29.8 ms
+[2m2026-12-08T01:10:41.322483Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 119 sleeps before a game tick since the last line, 20.5 ms on average, the longest 31.7 ms
+[2m2026-12-08T01:10:46.407102Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 127 sleeps before a game tick since the last line, 25.4 ms on average, the longest 30.0 ms
+[2m2026-12-08T01:10:51.517263Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 122 sleeps before a game tick since the last line, 28.3 ms on average, the longest 30.5 ms
+[2m2026-12-08T01:10:56.550103Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 115 sleeps before a game tick since the last line, 30.0 ms on average, the longest 31.2 ms
+[2m2026-12-08T01:11:01.585183Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 115 sleeps before a game tick since the last line, 30.2 ms on average, the longest 31.3 ms
+[2m2026-12-08T01:11:06.617390Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 115 sleeps before a game tick since the last line, 30.1 ms on average, the longest 31.0 ms
+[2m2026-12-08T01:11:11.748760Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 118 sleeps before a game tick since the last line, 29.8 ms on average, the longest 30.7 ms
+[2m2026-12-08T01:11:16.843008Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 117 sleeps before a game tick since the last line, 29.9 ms on average, the longest 31.2 ms
+[2m2026-12-08T01:11:21.905445Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 117 sleeps before a game tick since the last line, 29.4 ms on average, the longest 30.8 ms
+[2m2026-12-08T01:11:26.956146Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 114 sleeps before a game tick since the last line, 29.9 ms on average, the longest 31.3 ms
+[2m2026-12-08T01:11:32.001607Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 117 sleeps before a game tick since the last line, 29.7 ms on average, the longest 31.1 ms
+[2m2026-12-08T01:11:37.118912Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 119 sleeps before a game tick since the last line, 28.5 ms on average, the longest 29.6 ms
+[2m2026-12-08T01:11:42.199434Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 121 sleeps before a game tick since the last line, 27.7 ms on average, the longest 29.7 ms
+[2m2026-12-08T01:11:47.332008Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 124 sleeps before a game tick since the last line, 26.7 ms on average, the longest 28.4 ms
+[2m2026-12-08T01:11:52.454333Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 93 sleeps before a game tick since the last line, 23.3 ms on average, the longest 45.8 ms
+[2m2026-12-08T01:11:57.534900Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 104 sleeps before a game tick since the last line, 29.5 ms on average, the longest 45.2 ms
+[2m2026-12-08T01:12:02.633185Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 121 sleeps before a game tick since the last line, 4.1 ms on average, the longest 26.7 ms
+[2m2026-12-08T01:12:07.792806Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 115 sleeps before a game tick since the last line, 0.8 ms on average, the longest 8.7 ms
+[2m2026-12-08T01:12:12.889671Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 121 sleeps before a game tick since the last line, 0.7 ms on average, the longest 7.0 ms
+[2m2026-12-08T01:12:17.996518Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 116 sleeps before a game tick since the last line, 0.5 ms on average, the longest 9.8 ms
+[2m2026-12-08T01:12:23.083419Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 120 sleeps before a game tick since the last line, 16.7 ms on average, the longest 29.6 ms
+[2m2026-12-08T01:12:28.155378Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 124 sleeps before a game tick since the last line, 23.7 ms on average, the longest 27.3 ms
+[2m2026-12-08T01:12:33.279240Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 130 sleeps before a game tick since the last line, 20.4 ms on average, the longest 25.4 ms
+[2m2026-12-08T01:12:38.353020Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 131 sleeps before a game tick since the last line, 18.4 ms on average, the longest 24.2 ms
+[2m2026-12-08T01:12:43.439887Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 128 sleeps before a game tick since the last line, 17.2 ms on average, the longest 24.6 ms
+[2m2026-12-08T01:12:48.575858Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 120 sleeps before a game tick since the last line, 9.9 ms on average, the longest 26.7 ms
+[2m2026-12-08T01:12:53.662627Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 117 sleeps before a game tick since the last line, 1.2 ms on average, the longest 10.7 ms
+[2m2026-12-08T01:12:58.737211Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 123 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.0 ms
+[2m2026-12-08T01:13:03.884174Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 140 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.0 ms
+[2m2026-12-08T01:13:08.997254Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 121 sleeps before a game tick since the last line, 0.0 ms on average, the longest 1.4 ms
+[2m2026-12-08T01:13:14.102561Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 117 sleeps before a game tick since the last line, 0.3 ms on average, the longest 3.6 ms
+[2m2026-12-08T01:13:19.216903Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 138 sleeps before a game tick since the last line, 1.0 ms on average, the longest 13.8 ms
+[2m2026-12-08T01:13:24.307268Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 125 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.4 ms
+[2m2026-12-08T01:13:29.374301Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 108 sleeps before a game tick since the last line, 0.1 ms on average, the longest 3.6 ms
+[2m2026-12-08T01:13:34.478350Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 132 sleeps before a game tick since the last line, 0.1 ms on average, the longest 3.1 ms
+[2m2026-12-08T01:13:39.576580Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 120 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.3 ms
+[2m2026-12-08T01:13:44.692749Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 109 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.7 ms
+[2m2026-12-08T01:13:49.802747Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 114 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.7 ms
+[2m2026-12-08T01:13:54.910319Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 105 sleeps before a game tick since the last line, 0.1 ms on average, the longest 1.6 ms
+[2m2026-12-08T01:14:00.013708Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 114 sleeps before a game tick since the last line, 0.4 ms on average, the longest 8.0 ms
+[2m2026-12-08T01:14:05.144517Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 134 sleeps before a game tick since the last line, 0.8 ms on average, the longest 11.1 ms
+[2m2026-12-08T01:14:10.274397Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 132 sleeps before a game tick since the last line, 8.1 ms on average, the longest 28.0 ms
+[2m2026-12-08T01:14:15.382738Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 117 sleeps before a game tick since the last line, 14.4 ms on average, the longest 29.2 ms
+[2m2026-12-08T01:14:20.441258Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 113 sleeps before a game tick since the last line, 1.1 ms on average, the longest 9.6 ms
+[2m2026-12-08T01:14:25.590742Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 119 sleeps before a game tick since the last line, 1.6 ms on average, the longest 18.3 ms
+[2m2026-12-08T01:14:30.638616Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 128 sleeps before a game tick since the last line, 0.4 ms on average, the longest 4.8 ms
+[2m2026-12-08T01:14:35.746812Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 147 sleeps before a game tick since the last line, 0.2 ms on average, the longest 3.7 ms
+[2m2026-12-08T01:14:40.853454Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 129 sleeps before a game tick since the last line, 0.2 ms on average, the longest 3.1 ms
+[2m2026-12-08T01:14:45.998871Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 133 sleeps before a game tick since the last line, 0.4 ms on average, the longest 5.6 ms
+[2m2026-12-08T01:14:51.070492Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 120 sleeps before a game tick since the last line, 1.0 ms on average, the longest 11.1 ms
+[2m2026-12-08T01:14:56.122408Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 125 sleeps before a game tick since the last line, 1.0 ms on average, the longest 7.7 ms
+[2m2026-12-08T01:15:01.243666Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 144 sleeps before a game tick since the last line, 0.7 ms on average, the longest 11.9 ms
+[2m2026-12-08T01:15:06.349913Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 117 sleeps before a game tick since the last line, 0.1 ms on average, the longest 2.4 ms
+[2m2026-12-08T01:15:11.459585Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 132 sleeps before a game tick since the last line, 1.1 ms on average, the longest 10.2 ms
+[2m2026-12-08T01:15:16.530629Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 123 sleeps before a game tick since the last line, 1.4 ms on average, the longest 15.4 ms
+[2m2026-12-08T01:15:21.612862Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 111 sleeps before a game tick since the last line, 0.4 ms on average, the longest 6.3 ms
+[2m2026-12-08T01:15:26.729547Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 105 sleeps before a game tick since the last line, 1.8 ms on average, the longest 12.1 ms
+[2m2026-12-08T01:15:31.838885Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 96 sleeps before a game tick since the last line, 0.3 ms on average, the longest 4.8 ms
+[2m2026-12-08T01:15:36.984739Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 102 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.1 ms
+[2m2026-12-08T01:15:42.189022Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 98 sleeps before a game tick since the last line, 0.3 ms on average, the longest 6.8 ms
+[2m2026-12-08T01:15:47.331382Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 93 sleeps before a game tick since the last line, 0.2 ms on average, the longest 4.0 ms
+[2m2026-12-08T01:15:52.440018Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 103 sleeps before a game tick since the last line, 0.5 ms on average, the longest 5.2 ms
+[2m2026-12-08T01:15:57.563641Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 106 sleeps before a game tick since the last line, 1.5 ms on average, the longest 12.1 ms
+[2m2026-12-08T01:16:02.681615Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 106 sleeps before a game tick since the last line, 1.4 ms on average, the longest 13.2 ms
+[2m2026-12-08T01:16:07.834495Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 109 sleeps before a game tick since the last line, 0.8 ms on average, the longest 9.9 ms
+[2m2026-12-08T01:16:12.986627Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 106 sleeps before a game tick since the last line, 0.4 ms on average, the longest 6.0 ms
+[2m2026-12-08T01:16:18.092988Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 112 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.0 ms
+[2m2026-12-08T01:16:23.248621Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 102 sleeps before a game tick since the last line, 1.0 ms on average, the longest 8.7 ms
+[2m2026-12-08T01:16:28.380194Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 104 sleeps before a game tick since the last line, 0.4 ms on average, the longest 6.5 ms
+[2m2026-12-08T01:16:33.431238Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 94 sleeps before a game tick since the last line, 0.8 ms on average, the longest 10.2 ms
+[2m2026-12-08T01:16:38.522955Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 113 sleeps before a game tick since the last line, 4.2 ms on average, the longest 24.7 ms
+[2m2026-12-08T01:16:43.720620Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 101 sleeps before a game tick since the last line, 3.6 ms on average, the longest 31.9 ms
+[2m2026-12-08T01:16:48.871419Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 102 sleeps before a game tick since the last line, 11.1 ms on average, the longest 33.0 ms
+[2m2026-12-08T01:16:54.006686Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 100 sleeps before a game tick since the last line, 0.3 ms on average, the longest 5.8 ms
+[2m2026-12-08T01:16:59.142881Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 116 sleeps before a game tick since the last line, 0.1 ms on average, the longest 1.3 ms
+[2m2026-12-08T01:17:04.273324Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 126 sleeps before a game tick since the last line, 0.2 ms on average, the longest 5.3 ms
+[2m2026-12-08T01:17:09.413762Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 129 sleeps before a game tick since the last line, 0.2 ms on average, the longest 3.9 ms
+[2m2026-12-08T01:17:14.533658Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 95 sleeps before a game tick since the last line, 0.2 ms on average, the longest 9.1 ms
+[2m2026-12-08T01:17:19.696258Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 89 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.0 ms
+[2m2026-12-08T01:17:24.850062Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 109 sleeps before a game tick since the last line, 0.4 ms on average, the longest 8.5 ms
+[2m2026-12-08T01:17:29.932313Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 103 sleeps before a game tick since the last line, 0.8 ms on average, the longest 14.0 ms
+[2m2026-12-08T01:17:34.997298Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 114 sleeps before a game tick since the last line, 0.1 ms on average, the longest 2.7 ms
+[2m2026-12-08T01:17:40.110826Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 98 sleeps before a game tick since the last line, 0.1 ms on average, the longest 1.7 ms
+[2m2026-12-08T01:17:45.163229Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 123 sleeps before a game tick since the last line, 0.7 ms on average, the longest 9.8 ms
+[2m2026-12-08T01:17:50.234271Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 134 sleeps before a game tick since the last line, 8.4 ms on average, the longest 23.5 ms
+[2m2026-12-08T01:17:55.317233Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 141 sleeps before a game tick since the last line, 16.4 ms on average, the longest 22.4 ms
+[2m2026-12-08T01:18:00.494002Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 122 sleeps before a game tick since the last line, 18.0 ms on average, the longest 29.5 ms
+[2m2026-12-08T01:18:05.608309Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 121 sleeps before a game tick since the last line, 7.4 ms on average, the longest 27.9 ms
+[2m2026-12-08T01:18:10.679533Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 120 sleeps before a game tick since the last line, 14.3 ms on average, the longest 32.1 ms
+[2m2026-12-08T01:18:15.755368Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 136 sleeps before a game tick since the last line, 22.2 ms on average, the longest 27.6 ms
+[2m2026-12-08T01:18:20.901442Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 125 sleeps before a game tick since the last line, 26.3 ms on average, the longest 32.5 ms
+[2m2026-12-08T01:18:25.980912Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 125 sleeps before a game tick since the last line, 25.5 ms on average, the longest 29.2 ms
+[2m2026-12-08T01:18:31.120171Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 121 sleeps before a game tick since the last line, 24.1 ms on average, the longest 31.6 ms
+[2m2026-12-08T01:18:36.240534Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 123 sleeps before a game tick since the last line, 26.4 ms on average, the longest 33.6 ms
+[2m2026-12-08T01:18:41.319061Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 113 sleeps before a game tick since the last line, 15.2 ms on average, the longest 32.2 ms
+[2m2026-12-08T01:18:46.439566Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 118 sleeps before a game tick since the last line, 16.2 ms on average, the longest 32.9 ms
+[2m2026-12-08T01:18:51.531110Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 117 sleeps before a game tick since the last line, 16.9 ms on average, the longest 30.9 ms
+[2m2026-12-08T01:18:56.629734Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 122 sleeps before a game tick since the last line, 20.1 ms on average, the longest 33.7 ms
+[2m2026-12-08T01:19:01.749172Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 111 sleeps before a game tick since the last line, 32.7 ms on average, the longest 37.5 ms
+[2m2026-12-08T01:19:01.911247Z[0m [32m INFO[0m [2mlarp_gpu::slfg[0m[2m:[0m Streamline: DLSS Frame Generation switched [3mon[0m[2m=[0mfalse [3mtimes[0m[2m=[0m1 [3mcode[0m[2m=[0m0 [3mresult[0m[2m=[0m"ok"
+[2m2026-12-08T01:19:06.187502Z[0m [32m INFO[0m [2mlarp_gpu::slfg[0m[2m:[0m Streamline: DLSS Frame Generation switched [3mon[0m[2m=[0mtrue [3mtimes[0m[2m=[0m2 [3mcode[0m[2m=[0m0 [3mresult[0m[2m=[0m"ok"
+[2m2026-12-08T01:19:06.874747Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 113 sleeps before a game tick since the last line, 2.1 ms on average, the longest 31.9 ms
+[2m2026-12-08T01:19:12.003638Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 130 sleeps before a game tick since the last line, 2.9 ms on average, the longest 19.0 ms
+[2m2026-12-08T01:19:17.035172Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 134 sleeps before a game tick since the last line, 7.3 ms on average, the longest 29.4 ms
+[2m2026-12-08T01:19:22.108185Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 133 sleeps before a game tick since the last line, 19.6 ms on average, the longest 27.4 ms
+[2m2026-12-08T01:19:27.207805Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 149 sleeps before a game tick since the last line, 18.4 ms on average, the longest 22.7 ms
+[2m2026-12-08T01:19:32.322881Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 146 sleeps before a game tick since the last line, 10.5 ms on average, the longest 27.1 ms
+[2m2026-12-08T01:19:37.406246Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 129 sleeps before a game tick since the last line, 24.0 ms on average, the longest 34.2 ms
+[2m2026-12-08T01:19:42.488086Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 119 sleeps before a game tick since the last line, 25.1 ms on average, the longest 31.5 ms
+[2m2026-12-08T01:19:47.574402Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 146 sleeps before a game tick since the last line, 16.3 ms on average, the longest 26.1 ms
+[2m2026-12-08T01:19:52.671523Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 141 sleeps before a game tick since the last line, 17.7 ms on average, the longest 27.0 ms
+[2m2026-12-08T01:19:57.774222Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 149 sleeps before a game tick since the last line, 17.4 ms on average, the longest 26.4 ms
+[2m2026-12-08T01:20:02.941157Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 155 sleeps before a game tick since the last line, 1.1 ms on average, the longest 14.9 ms
+[2m2026-12-08T01:20:08.040617Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 153 sleeps before a game tick since the last line, 1.2 ms on average, the longest 20.0 ms
+[2m2026-12-08T01:20:13.066580Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 142 sleeps before a game tick since the last line, 10.9 ms on average, the longest 22.7 ms
+[2m2026-12-08T01:20:18.154044Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 150 sleeps before a game tick since the last line, 20.2 ms on average, the longest 22.0 ms
+[2m2026-12-08T01:20:23.243642Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 147 sleeps before a game tick since the last line, 19.9 ms on average, the longest 21.9 ms
+[2m2026-12-08T01:20:28.348648Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 141 sleeps before a game tick since the last line, 21.8 ms on average, the longest 24.2 ms
+[2m2026-12-08T01:20:33.451773Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 149 sleeps before a game tick since the last line, 9.5 ms on average, the longest 23.2 ms
+[2m2026-12-08T01:20:38.572703Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 144 sleeps before a game tick since the last line, 2.0 ms on average, the longest 12.7 ms
+[2m2026-12-08T01:20:43.691569Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 133 sleeps before a game tick since the last line, 7.7 ms on average, the longest 27.5 ms
+[2m2026-12-08T01:20:48.804570Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 123 sleeps before a game tick since the last line, 23.2 ms on average, the longest 29.4 ms
+[2m2026-12-08T01:20:53.868270Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 126 sleeps before a game tick since the last line, 17.0 ms on average, the longest 26.4 ms
+[2m2026-12-08T01:20:58.955898Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 110 sleeps before a game tick since the last line, 24.6 ms on average, the longest 31.7 ms
+[2m2026-12-08T01:21:04.016269Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 113 sleeps before a game tick since the last line, 6.4 ms on average, the longest 22.7 ms
+[2m2026-12-08T01:21:09.118495Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 138 sleeps before a game tick since the last line, 21.7 ms on average, the longest 22.7 ms
+[2m2026-12-08T01:21:14.227541Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 137 sleeps before a game tick since the last line, 21.1 ms on average, the longest 23.6 ms
+[2m2026-12-08T01:21:19.355027Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 124 sleeps before a game tick since the last line, 17.0 ms on average, the longest 26.2 ms
+[2m2026-12-08T01:21:24.461317Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 126 sleeps before a game tick since the last line, 16.8 ms on average, the longest 26.7 ms
+[2m2026-12-08T01:21:29.528311Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 117 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.2 ms
+[2m2026-12-08T01:21:34.718643Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 113 sleeps before a game tick since the last line, 0.3 ms on average, the longest 13.7 ms
+[2m2026-12-08T01:21:39.835549Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 138 sleeps before a game tick since the last line, 12.0 ms on average, the longest 22.3 ms
+[2m2026-12-08T01:21:44.937482Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 135 sleeps before a game tick since the last line, 21.9 ms on average, the longest 23.3 ms
+[2m2026-12-08T01:21:50.063210Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 135 sleeps before a game tick since the last line, 22.4 ms on average, the longest 23.5 ms
+[2m2026-12-08T01:21:55.127631Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 130 sleeps before a game tick since the last line, 23.1 ms on average, the longest 24.9 ms
+[2m2026-12-08T01:22:00.297525Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 130 sleeps before a game tick since the last line, 22.7 ms on average, the longest 25.4 ms
+[2m2026-12-08T01:22:05.428247Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 108 sleeps before a game tick since the last line, 6.2 ms on average, the longest 26.1 ms
+[2m2026-12-08T01:22:10.533216Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 117 sleeps before a game tick since the last line, 5.1 ms on average, the longest 26.8 ms
+[2m2026-12-08T01:22:15.655850Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 117 sleeps before a game tick since the last line, 10.2 ms on average, the longest 24.8 ms
+[2m2026-12-08T01:22:20.699465Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 128 sleeps before a game tick since the last line, 10.8 ms on average, the longest 19.8 ms
+[2m2026-12-08T01:22:25.769625Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 122 sleeps before a game tick since the last line, 11.8 ms on average, the longest 25.3 ms
+[2m2026-12-08T01:22:30.899613Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 135 sleeps before a game tick since the last line, 17.9 ms on average, the longest 25.4 ms
+[2m2026-12-08T01:22:35.994180Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 123 sleeps before a game tick since the last line, 7.7 ms on average, the longest 21.7 ms
+[2m2026-12-08T01:22:41.224850Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 106 sleeps before a game tick since the last line, 3.1 ms on average, the longest 25.4 ms
+[2m2026-12-08T01:22:46.347963Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 113 sleeps before a game tick since the last line, 15.7 ms on average, the longest 31.6 ms
+[2m2026-12-08T01:22:51.550256Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 100 sleeps before a game tick since the last line, 13.8 ms on average, the longest 32.4 ms
+[2m2026-12-08T01:22:56.639054Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 140 sleeps before a game tick since the last line, 6.1 ms on average, the longest 18.6 ms
+[2m2026-12-08T01:23:01.705852Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 152 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.0 ms
+[2m2026-12-08T01:23:06.772405Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 152 sleeps before a game tick since the last line, 0.0 ms on average, the longest 1.0 ms
+[2m2026-12-08T01:23:11.872446Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 152 sleeps before a game tick since the last line, 0.9 ms on average, the longest 19.0 ms
+[2m2026-12-08T01:23:16.949202Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 142 sleeps before a game tick since the last line, 2.3 ms on average, the longest 17.6 ms
+[2m2026-12-08T01:23:22.072361Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 139 sleeps before a game tick since the last line, 12.6 ms on average, the longest 26.7 ms
+[2m2026-12-08T01:23:27.172623Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 152 sleeps before a game tick since the last line, 3.1 ms on average, the longest 18.5 ms
+[2m2026-12-08T01:23:32.306056Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 123 sleeps before a game tick since the last line, 9.5 ms on average, the longest 23.4 ms
+[2m2026-12-08T01:23:37.438491Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 150 sleeps before a game tick since the last line, 2.9 ms on average, the longest 21.6 ms
+[2m2026-12-08T01:23:42.538507Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 153 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.0 ms
+[2m2026-12-08T01:23:47.605180Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 152 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.0 ms
+[2m2026-12-08T01:23:52.738554Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 154 sleeps before a game tick since the last line, 2.8 ms on average, the longest 20.6 ms
+[2m2026-12-08T01:23:57.838319Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 153 sleeps before a game tick since the last line, 0.5 ms on average, the longest 15.8 ms
+[2m2026-12-08T01:24:02.975123Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 153 sleeps before a game tick since the last line, 0.2 ms on average, the longest 9.3 ms
+[2m2026-12-08T01:24:08.071954Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 125 sleeps before a game tick since the last line, 7.7 ms on average, the longest 25.7 ms
+[2m2026-12-08T01:24:13.173788Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 111 sleeps before a game tick since the last line, 13.7 ms on average, the longest 29.5 ms
+[2m2026-12-08T01:24:18.280549Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 117 sleeps before a game tick since the last line, 6.9 ms on average, the longest 28.0 ms
+[2m2026-12-08T01:24:23.380894Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 120 sleeps before a game tick since the last line, 5.9 ms on average, the longest 26.0 ms
+[2m2026-12-08T01:24:28.477099Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 115 sleeps before a game tick since the last line, 3.0 ms on average, the longest 16.9 ms
+[2m2026-12-08T01:24:33.572833Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 110 sleeps before a game tick since the last line, 7.0 ms on average, the longest 26.6 ms
+[2m2026-12-08T01:24:38.713801Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 105 sleeps before a game tick since the last line, 1.9 ms on average, the longest 12.6 ms
+[2m2026-12-08T01:24:43.785525Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 116 sleeps before a game tick since the last line, 12.3 ms on average, the longest 27.0 ms
+[2m2026-12-08T01:24:48.939534Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 112 sleeps before a game tick since the last line, 5.6 ms on average, the longest 27.3 ms
+[2m2026-12-08T01:24:54.058640Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 116 sleeps before a game tick since the last line, 0.7 ms on average, the longest 7.0 ms
+[2m2026-12-08T01:24:59.126923Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 126 sleeps before a game tick since the last line, 0.1 ms on average, the longest 0.7 ms
+[2m2026-12-08T01:25:04.206175Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 107 sleeps before a game tick since the last line, 0.1 ms on average, the longest 1.4 ms
+[2m2026-12-08T01:25:09.284822Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 122 sleeps before a game tick since the last line, 0.6 ms on average, the longest 7.4 ms
+[2m2026-12-08T01:25:14.379748Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 120 sleeps before a game tick since the last line, 0.6 ms on average, the longest 3.6 ms
+[2m2026-12-08T01:25:19.449096Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 128 sleeps before a game tick since the last line, 1.9 ms on average, the longest 16.9 ms
+[2m2026-12-08T01:25:24.578620Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 118 sleeps before a game tick since the last line, 1.1 ms on average, the longest 12.9 ms
+[2m2026-12-08T01:25:29.674492Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 108 sleeps before a game tick since the last line, 0.5 ms on average, the longest 6.9 ms
+[2m2026-12-08T01:25:34.773973Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 108 sleeps before a game tick since the last line, 0.8 ms on average, the longest 7.6 ms
+[2m2026-12-08T01:25:39.900803Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 109 sleeps before a game tick since the last line, 1.0 ms on average, the longest 9.2 ms
+[2m2026-12-08T01:25:45.063895Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 105 sleeps before a game tick since the last line, 1.1 ms on average, the longest 11.7 ms
+[2m2026-12-08T01:25:50.195719Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 106 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.1 ms
+[2m2026-12-08T01:25:55.315178Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 96 sleeps before a game tick since the last line, 0.1 ms on average, the longest 3.0 ms
+[2m2026-12-08T01:26:00.416759Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 126 sleeps before a game tick since the last line, 0.9 ms on average, the longest 10.1 ms
+[2m2026-12-08T01:26:05.504263Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 123 sleeps before a game tick since the last line, 0.8 ms on average, the longest 11.3 ms
+[2m2026-12-08T01:26:10.647081Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 115 sleeps before a game tick since the last line, 1.0 ms on average, the longest 8.6 ms
+[2m2026-12-08T01:26:15.811748Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 106 sleeps before a game tick since the last line, 1.8 ms on average, the longest 15.7 ms
+[2m2026-12-08T01:26:20.880161Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 125 sleeps before a game tick since the last line, 2.4 ms on average, the longest 10.7 ms
+[2m2026-12-08T01:26:26.004941Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 111 sleeps before a game tick since the last line, 3.4 ms on average, the longest 14.7 ms
+[2m2026-12-08T01:26:31.097598Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 128 sleeps before a game tick since the last line, 12.3 ms on average, the longest 24.6 ms
+[2m2026-12-08T01:26:36.169431Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 141 sleeps before a game tick since the last line, 19.2 ms on average, the longest 23.2 ms
+[2m2026-12-08T01:26:41.271397Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 130 sleeps before a game tick since the last line, 18.4 ms on average, the longest 25.3 ms
+[2m2026-12-08T01:26:46.380993Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 129 sleeps before a game tick since the last line, 22.0 ms on average, the longest 26.8 ms
+[2m2026-12-08T01:26:51.528562Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 126 sleeps before a game tick since the last line, 1.8 ms on average, the longest 11.8 ms
+[2m2026-12-08T01:26:56.584923Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 115 sleeps before a game tick since the last line, 0.4 ms on average, the longest 5.4 ms
+[2m2026-12-08T01:27:01.713742Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 106 sleeps before a game tick since the last line, 0.1 ms on average, the longest 3.5 ms
+[2m2026-12-08T01:27:06.906838Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 101 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.0 ms
+[2m2026-12-08T01:27:12.115792Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 89 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.0 ms
+[2m2026-12-08T01:27:17.330597Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 80 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.0 ms
+[2m2026-12-08T01:27:22.490655Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 84 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.0 ms
+[2m2026-12-08T01:27:27.647265Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 74 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.1 ms
+[2m2026-12-08T01:27:32.910921Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 89 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.0 ms
+[2m2026-12-08T01:27:38.157789Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 80 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.0 ms
+[2m2026-12-08T01:27:43.397410Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 77 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.0 ms
+[2m2026-12-08T01:27:48.702035Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 80 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.1 ms
+[2m2026-12-08T01:27:53.893217Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 83 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.0 ms
+[2m2026-12-08T01:27:58.986986Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 92 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.0 ms
+[2m2026-12-08T01:28:04.130238Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 88 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.0 ms
+[2m2026-12-08T01:28:09.484222Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 84 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.0 ms
+[2m2026-12-08T01:28:14.587784Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 70 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.0 ms
+[2m2026-12-08T01:28:19.747491Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 93 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.8 ms
+[2m2026-12-08T01:28:24.897146Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 108 sleeps before a game tick since the last line, 0.1 ms on average, the longest 1.3 ms
+[2m2026-12-08T01:28:30.010708Z[0m [32m INFO[0m [2mlarp_gpu::reflex[0m[2m:[0m   Reflex: 105 sleeps before a game tick since the last line, 0.0 ms on average, the longest 0.0 ms

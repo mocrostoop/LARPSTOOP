@@ -1,0 +1,10 @@
+; LARPSTOOP - reference menu_style.ini for Frame Generation on RTX 20/30.
+; Copy the mfg_unlocker line into YOUR data\<game-id>\menu_style.ini.
+; Keep your own values for the other keys - this file is only a reference.
+console = series-s          ; your console profile (series-s or series-x)
+controls = pad              ; your input
+display_mode = borderless
+mfg_unlocker = 1            ; <-- THIS enables the FG path on RTX 20/30
+perf_overlay = 1            ; recommended while testing: shows base + FG fps
+see = 10
+style = new

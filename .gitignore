@@ -1,3 +1,10 @@
 /target
 **/*.rs.bk
 
+
+# fork-local packaging/reference downloads (never commit zips)
+/packages/
+
+# release binaries live on GitHub Releases, never in git
+/releases/**/*.zip
+/releases/**/*.tar.gz

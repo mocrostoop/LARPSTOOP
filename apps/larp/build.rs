@@ -240,3 +240,5 @@ fn replacements() {
     }
     assert!(failed.is_empty(), "replacement shaders:\n{}", failed.join("\n"));
 }
+
+// workspace moved larp-src -> larp-fork: force build-script recompile so CARGO_MANIFEST_DIR bakes fresh

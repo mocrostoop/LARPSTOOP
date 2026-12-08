@@ -1,0 +1,1 @@
+﻿20261208-005808 | <install-dir>\series-s.cmd

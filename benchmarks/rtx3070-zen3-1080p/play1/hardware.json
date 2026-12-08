@@ -1,0 +1,17 @@
+﻿{
+  "cpu_name": "AMD Ryzen 5 5600 6-Core Processor              ",
+  "cpu_cores": 6.0,
+  "cpu_threads": 12.0,
+  "cpu_clock_mhz": 3501.0,
+  "cpu_l3_mb": 32.0,
+  "ram_sticks": 4.0,
+  "ram_total_gb": 32.0,
+  "ram_speed_mhz": 2667.0,
+  "ram_slots": "DIMM 0,DIMM 1,DIMM 0,DIMM 1",
+  "board": "Micro-Star International Co., Ltd. B550M PRO-VDH (MS-7C95)",
+  "os": "Microsoft Windows 11 Pro build 26300",
+  "gpu_name": "NVIDIA GeForce RTX 3070",
+  "gpu_vram_gb": 8.0,
+  "gpu_driver": "621.47",
+  "hags": 2.0
+}
